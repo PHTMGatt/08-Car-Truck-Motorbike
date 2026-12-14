@@ -1,17 +1,34 @@
-# <08 TypeScript-OOP>
+# Vehicle Builder
 
-## Description
+A TypeScript command-line program for practising classes: create a car, truck or motorbike, then start it, drive it, tow with it or pop a wheelie.
 
-We learned how to extend off of classes and create constructors so we can build on existing objects and give them more functionality and meaning.
+Coursework by Bryen Gatt, February to April 2025. The base `Vehicle` and `Car` classes came from the course starter. I added the truck and motorbike classes and their menu actions.
 
-- This was fun to learn because it was manageable.
-- This project was built so we can learn how to extend objects and give them more meaning
-- This allows our code to be more "dry" so its not as repetitive
+## Run it
 
-## Installation
+Needs Node.js 18 or newer.
 
--Node.js
+```bash
+git clone https://github.com/PHTMGatt/08-Car-Truck-Motorbike.git
+cd 08-Car-Truck-Motorbike
+npm install
+npm start
+```
 
-## Video
+## How it is built
 
-- https://youtu.be/iQfQ9i6gC-U
+| Class | What it adds |
+|---|---|
+| `Vehicle` | Start, stop, speed, turn and reverse |
+| `Car` | Four wheels |
+| `Truck` | Towing, up to its towing capacity and never itself |
+| `Motorbike` | Two wheels and a wheelie |
+| `Cli` | The menu, built with Inquirer |
+
+There are no automated tests.
+
+## What I learned
+
+- Sharing behaviour through a base class, and overriding only what differs.
+- Using an interface (`AbleToTow`) for something only one kind of vehicle can do.
+- Letting one list hold several types, then checking which one it is before towing.

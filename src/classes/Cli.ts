@@ -429,13 +429,10 @@ else if (answers.action === 'Wheelie') {
   for (let i = 0; i < this.vehicles.length; i++) {
     if (this.vehicles[i].vin === this.selectedVehicleVin && this.vehicles[i] instanceof Motorbike) {
       selectedMotorbike = this.vehicles[i] as Motorbike;
-      // check if the selected vehicle is a motorbike
-      (this.vehicles[i] as Motorbike).wheelie();
     }
   }
   if (selectedMotorbike) {
     selectedMotorbike.wheelie();
-    return;
   }else {
     console.log('The selected vehicle is not a motorbike. Please select a motorbike to perform a wheelie.');
   }

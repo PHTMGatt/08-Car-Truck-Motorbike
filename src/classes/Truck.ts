@@ -48,8 +48,6 @@ class Truck extends Vehicle implements AbleToTow {
     this.weight = weight;
     this.topSpeed = topSpeed;
     this.towingCapacity = towingCapacity;
-    
-    this.towingCapacity = towingCapacity;
     if (wheels.length !== 4) {
       this.wheels = [new Wheel(), new Wheel(), new Wheel(), new Wheel()];
     }
@@ -95,12 +93,9 @@ class Truck extends Vehicle implements AbleToTow {
       console.log(`Towing Capacity: ${this.towingCapacity}`);
       console.log('Wheels:');
 
-      // this.wheels.forEach((wheel, index) => {
-      //   console.log(`Wheel ${index + 1}:`);
-      //   wheel.printDetails();
-      // });
-
-
+      this.wheels.forEach((wheel, index) => {
+        console.log(`Wheel ${index + 1}: ${wheel.getDiameter} inch with a ${wheel.getTireBrand} tire`);
+      });
     }
   }
     // Export the Truck class as the default export
